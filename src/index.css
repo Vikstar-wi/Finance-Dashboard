@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Dark mode uses the .dark class on <html> */
+@variant dark (&:where(.dark, .dark *));
+
+* {
+  font-family: 'IBM Plex Sans', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}

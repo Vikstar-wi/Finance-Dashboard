@@ -1,0 +1,45 @@
+
+export const CATEGORY_COLORS = {
+  'Food & Dining':  '#f59e0b',
+  'Transport':      '#3b82f6',
+  'Shopping':       '#8b5cf6',
+  'Entertainment':  '#ec4899',
+  'Healthcare':     '#10b981',
+  'Utilities':      '#6366f1',
+  'Salary':         '#22c55e',
+  'Freelance':      '#14b8a6',
+  'Investment':     '#f97316',
+  'Rent':           '#ef4444',
+}
+
+export const CATEGORIES = Object.keys(CATEGORY_COLORS)
+
+export const SEED_TRANSACTIONS = [
+  { id: 1,  date: '2026-01-05', amount: 85000, category: 'Salary',        type: 'income',  description: 'Monthly Salary' },
+  { id: 2,  date: '2026-01-07', amount: 1200,  category: 'Food & Dining', type: 'expense', description: 'Groceries & Restaurants' },
+  { id: 3,  date: '2026-01-10', amount: 500,   category: 'Transport',     type: 'expense', description: 'Uber & Metro' },
+  { id: 4,  date: '2026-01-12', amount: 3500,  category: 'Freelance',     type: 'income',  description: 'Design Project' },
+  { id: 5,  date: '2026-01-14', amount: 8500,  category: 'Rent',          type: 'expense', description: 'Monthly Rent' },
+  { id: 6,  date: '2026-01-16', amount: 2300,  category: 'Shopping',      type: 'expense', description: 'Clothes & Accessories' },
+  { id: 7,  date: '2026-01-18', amount: 600,   category: 'Entertainment', type: 'expense', description: 'OTT & Events' },
+  { id: 8,  date: '2026-01-20', amount: 800,   category: 'Healthcare',    type: 'expense', description: 'Doctor & Medicines' },
+  { id: 9,  date: '2026-01-22', amount: 1500,  category: 'Utilities',     type: 'expense', description: 'Electricity & Internet' },
+  { id: 10, date: '2026-01-25', amount: 5000,  category: 'Investment',    type: 'income',  description: 'Dividend Income' },
+  { id: 11, date: '2026-02-05', amount: 85000, category: 'Salary',        type: 'income',  description: 'Monthly Salary' },
+  { id: 12, date: '2026-02-08', amount: 1800,  category: 'Food & Dining', type: 'expense', description: 'Dining Out' },
+  { id: 13, date: '2026-02-11', amount: 400,   category: 'Transport',     type: 'expense', description: 'Cab Rides' },
+  { id: 14, date: '2026-02-13', amount: 4200,  category: 'Freelance',     type: 'income',  description: 'Web Dev Project' },
+  { id: 15, date: '2026-02-15', amount: 8500,  category: 'Rent',          type: 'expense', description: 'Monthly Rent' },
+  { id: 16, date: '2026-02-17', amount: 1200,  category: 'Shopping',      type: 'expense', description: 'Electronics' },
+  { id: 17, date: '2026-02-19', amount: 450,   category: 'Entertainment', type: 'expense', description: 'Movies & Gaming' },
+  { id: 18, date: '2026-02-23', amount: 1800,  category: 'Utilities',     type: 'expense', description: 'Bills' },
+  { id: 19, date: '2026-03-05', amount: 85000, category: 'Salary',        type: 'income',  description: 'Monthly Salary' },
+  { id: 20, date: '2026-03-09', amount: 2100,  category: 'Food & Dining', type: 'expense', description: 'Groceries' },
+  { id: 21, date: '2026-03-12', amount: 700,   category: 'Transport',     type: 'expense', description: 'Fuel & Cabs' },
+  { id: 22, date: '2026-03-14', amount: 6000,  category: 'Freelance',     type: 'income',  description: 'Mobile App Project' },
+  { id: 23, date: '2026-03-16', amount: 8500,  category: 'Rent',          type: 'expense', description: 'Monthly Rent' },
+  { id: 24, date: '2026-03-18', amount: 3400,  category: 'Shopping',      type: 'expense', description: 'Home Decor' },
+  { id: 25, date: '2026-03-20', amount: 900,   category: 'Healthcare',    type: 'expense', description: 'Gym Membership' },
+  { id: 26, date: '2026-03-25', amount: 1600,  category: 'Utilities',     type: 'expense', description: 'Internet & Mobile' },
+  { id: 27, date: '2026-03-28', amount: 7500,  category: 'Investment',    type: 'income',  description: 'Stock Returns' },
+]
